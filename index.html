@@ -1,0 +1,167 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Good Ecommerce Colombia – Tecnología útil para tu día a día</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <!-- Page wrapper -->
+    <div class="page">
+        <!-- Hero / store header -->
+        <header class="hero">
+            <div class="hero__content">
+                <img src="assets/logo" alt="Logotipo de Good Ecommerce Colombia" class="hero__logo" />
+                <div>
+                    <p class="hero__eyebrow">Good Ecommerce Colombia</p>
+                    <h1>Good Ecommerce Colombia</h1>
+                    <p class="hero__lead">Tecnología útil para tu día a día, con envío nacional y soporte cercano.</p>
+                </div>
+            </div>
+            <p class="hero__subtitle">Envíos rápidos a todo el país, garantía directa con el proveedor y soporte dedicado.</p>
+        </header>
+        <!-- Product cards section -->
+        <section class="products" aria-labelledby="products-title">
+            <div class="section-header">
+                <p class="section-label">Colecciones destacadas</p>
+                <h2 id="products-title">Ofertas exclusivas para ti</h2>
+            </div>
+            <div class="product-grid">
+                <article class="product-card">
+                    <img src="assets/products/product1" alt="Combo Smartwatch y audífonos" class="product-card__image" />
+                    <div class="product-card__body">
+                        <div class="product-card__meta">
+                            <h3>Combo Smartwatch + Audífonos (Tech)</h3>
+                            <p class="product-card__price">$74.900</p>
+                        </div>
+                        <ul class="product-card__benefits">
+                            <li>📦 ¿Cómo funciona el combo?</li>
+                            <li>⌚ Smartwatch T800 Ultra se conecta por Bluetooth a tu celular 📲</li>
+                            <li>🔔 Recibe notificaciones de llamadas y mensajes, monitorea pasos y actividad física 🏃‍♂️</li>
+                            <li>⚡ Carga inalámbrica y diseño premium para el día a día</li>
+                            <li>🎧 Audífonos Bluetooth listos para música y llamadas con estuche digital 🔋</li>
+                            <li>✨ Práctico, moderno y perfecto para tu rutina diaria</li>
+                        </ul>
+                        <button class="buy-button" type="button" data-product="Combo Smartwatch + Audífonos (Tech)">Comprar ahora</button>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <img src="assets/products/product2" alt="Mini aire acondicionado portátil" class="product-card__image" />
+                    <div class="product-card__body">
+                        <div class="product-card__meta">
+                            <h3>Mini Aire Acondicionado Portátil</h3>
+                            <p class="product-card__price">$69.900</p>
+                        </div>
+                        <ul class="product-card__benefits">
+                            <li>✅ 3 funciones en 1: enfría con hielo, humidifica y purifica el aire</li>
+                            <li>❄️ Incluye 2 envases de agua/hielo para uso alternado y frío sin fin</li>
+                            <li>🔌 Portátil: se conecta por USB a tu PC, cargador o powerbank</li>
+                            <li>💧 Filtro integrado para un aire más puro y una piel hidratada incluso con el calor</li>
+                        </ul>
+                        <button class="buy-button" type="button" data-product="Mini Aire Acondicionado Portátil">Comprar ahora</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <!-- Order form section -->
+        <section class="order" id="order-section" aria-labelledby="order-title">
+            <div class="section-header">
+                <p class="section-label">Formulario de pedido</p>
+                <h2 id="order-title">Déjanos tus datos y te contactamos</h2>
+            </div>
+            <form id="order-form" novalidate>
+                <input type="hidden" id="product-choice" name="product" value="" />
+                <p class="selected-product" id="selected-product">Producto seleccionado: <span id="selected-product-name">Ninguno</span></p>
+                <div class="form-row">
+                    <label for="first-name">Nombres</label>
+                    <input type="text" id="first-name" name="firstName" placeholder="Juan Camilo" required />
+                </div>
+                <div class="form-row">
+                    <label for="last-name">Apellidos</label>
+                    <input type="text" id="last-name" name="lastName" placeholder="Gómez Pérez" required />
+                </div>
+                <div class="form-row">
+                    <label for="contact-phone">Número de teléfono</label>
+                    <div class="phone-field">
+                        <span class="phone-prefix" aria-hidden="true">+57</span>
+                        <input type="tel" id="contact-phone" name="phone" placeholder="300 123 4567" pattern="\d{7,10}" required />
+                    </div>
+                    <small>Usa un número colombiano válido; sin espacios extra.</small>
+                </div>
+                <div class="form-row">
+                    <label for="department">Departamento</label>
+                    <select id="department" name="department" required>
+                        <option value="" disabled selected>Selecciona tu departamento</option>
+                        <option value="Amazonas">Amazonas</option>
+                        <option value="Antioquia">Antioquia</option>
+                        <option value="Arauca">Arauca</option>
+                        <option value="Atlántico">Atlántico</option>
+                        <option value="Bolívar">Bolívar</option>
+                        <option value="Boyacá">Boyacá</option>
+                        <option value="Caldas">Caldas</option>
+                        <option value="Caquetá">Caquetá</option>
+                        <option value="Casanare">Casanare</option>
+                        <option value="Cauca">Cauca</option>
+                        <option value="Cesar">Cesar</option>
+                        <option value="Chocó">Chocó</option>
+                        <option value="Córdoba">Córdoba</option>
+                        <option value="Cundinamarca">Cundinamarca</option>
+                        <option value="Guainía">Guainía</option>
+                        <option value="Guaviare">Guaviare</option>
+                        <option value="Huila">Huila</option>
+                        <option value="La Guajira">La Guajira</option>
+                        <option value="Magdalena">Magdalena</option>
+                        <option value="Meta">Meta</option>
+                        <option value="Nariño">Nariño</option>
+                        <option value="Norte de Santander">Norte de Santander</option>
+                        <option value="Putumayo">Putumayo</option>
+                        <option value="Quindío">Quindío</option>
+                        <option value="Risaralda">Risaralda</option>
+                        <option value="San Andrés y Providencia">San Andrés y Providencia</option>
+                        <option value="Santander">Santander</option>
+                        <option value="Sucre">Sucre</option>
+                        <option value="Tolima">Tolima</option>
+                        <option value="Valle del Cauca">Valle del Cauca</option>
+                        <option value="Vaupés">Vaupés</option>
+                        <option value="Vichada">Vichada</option>
+                        <option value="Bogotá D.C.">Bogotá D.C.</option>
+                    </select>
+                </div>
+                <div class="form-row">
+                    <label for="city">Ciudad o municipio</label>
+                    <select id="city" name="city" disabled required>
+                        <option value="">Selecciona primero un departamento</option>
+                    </select>
+                </div>
+                <div class="form-row">
+                    <label for="address">Dirección</label>
+                    <input type="text" id="address" name="address" placeholder="Calle 12 # 34-56" required />
+                </div>
+                <div class="form-row">
+                    <label for="address-detail">Complemento de dirección</label>
+                    <input type="text" id="address-detail" name="addressDetail" placeholder="Apto 401, Torre Norte" />
+                </div>
+                <div class="form-row">
+                    <label for="email">Correo electrónico</label>
+                    <input type="email" id="email" name="email" placeholder="correo@dominio.com" required />
+                </div>
+                <p id="form-feedback" class="form-feedback" role="status" aria-live="polite"></p>
+                <button type="submit" class="primary-btn">Enviar pedido</button>
+            </form>
+            <p class="order-note">Te contactamos en menos de 24 horas para confirmar disponibilidad y envío.</p>
+        </section>
+    </div>
+    <!-- Floating WhatsApp contact -->
+    <div class="whatsapp-wrapper">
+        <span class="whatsapp-label">Contáctanos</span>
+        <a class="whatsapp-button" href="https://wa.me/573003721614" target="_blank" rel="noreferrer" aria-label="Enviar mensaje por WhatsApp">
+            <span class="whatsapp-icon">💬</span>
+            <span>+57 300 372 1614</span>
+        </a>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+    <script src="script.js" defer></script>
+</body>
+</html>
